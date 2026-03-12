@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Training Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+<h2>Training Feedback Portal</h2>
+
+<div class="menu">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#feedback">Feedback</a>
+<a href="Response.php">Response</a>
+</div>
+</nav>
+
+
+<!-- Home Section -->
+<section id="home" class="home">
+<h1>Welcome to Training Feedback Portal</h1>
+<p>Enhance your skills with our professional training programs.</p>
+<a href="#feedback" class="btn">Give Feedback</a>
+</section>
+
+
+<!-- About Section -->
+<section id="about" class="about">
+
+<h1>About Training</h1>
+
+<div class="about-box">
+
+<div class="card">
+<h3>Expert Trainers</h3>
+<p>Our training programs are delivered by industry experts with real experience.</p>
+</div>
+
+<div class="card">
+<h3>Practical Learning</h3>
+<p>Hands-on learning with real projects and case studies.</p>
+</div>
+
+<div class="card">
+<h3>Career Growth</h3>
+<p>Improve your technical and professional skills.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Feedback Section -->
+<section id="feedback" class="feedback">
+
+<h1>Training Feedback</h1>
+
+<div class="form-container">
+
+<form action="submit.php" method="POST" class="feedback-form">
+
+<div class="form-group">
+<label>Student Name</label>
+<input type="text" name="student_name" required>
+</div>
+
+<div class="form-group">
+<label>Training Program</label>
+<input type="text" name="training_program" required>
+</div>
+
+<div class="form-group">
+<label>Trainer Name</label>
+<input type="text" name="trainer_name" required>
+</div>
+
+<div class="form-group">
+<label>Rate Training</label>
+<select name="training_rating">
+<option>Excellent</option>
+<option>Good</option>
+<option>Average</option>
+<option>Poor</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Trainer Knowledge</label>
+<select name="trainer_knowledge">
+<option>Excellent</option>
+<option>Good</option>
+<option>Average</option>
+<option>Poor</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Material Quality</label>
+<select name="material_quality">
+<option>Excellent</option>
+<option>Good</option>
+<option>Average</option>
+<option>Poor</option>
+</select>
+</div>
+
+<div class="form-group full">
+<label>Suggestions</label>
+<textarea name="suggestions"></textarea>
+</div>
+
+<div class="form-group full">
+<button type="submit">Submit Feedback</button>
+</div>
+
+</form>
+
+</div>
+
+</section>
+<!-- Response -->
+ 
+
+<!-- Footer -->
+<footer>
+
+<p>© 2026 Training Portal</p>
+<p>Designed for Training Management System</p>
+
+</footer>
+
+</body>
+</html>
